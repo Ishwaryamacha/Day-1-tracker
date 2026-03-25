@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/tracker/', // 👈 IMPORTANT
+  base: '/Day-1-tracker/', 
 })
